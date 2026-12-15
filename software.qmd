@@ -12,14 +12,24 @@ listing:
         image: assets/millipaed_smol.jpg
         description: |
           A universal dose-finding app for paediatric anaesthesia, covering drug doses, equipment sizes and vital signs. The source data are published on this site as a standalone [Paediatric Dose Reference](pages/paed_ref.qmd); the app itself is currently private due to app store restrictions for drug dose calculators.
-      - title: "SquareTable"
-        path: https://github.com/cjdbarlow/squaretable-vs
-        image: assets/software/squaretable.svg
-        description: |
-          An editor extension for painless writing Markdown (and Pandoc Markdown! Grid tables!). It aligns columns as you type, allows easy removal or reordering of rows/columns/cells/lines, and generally makes writing Part One and Bedside Notebook much, much easier. Available for [VS Code](https://github.com/cjdbarlow/squaretable-vs) and [Sublime Text](https://github.com/cjdbarlow/squaretable-st).
       - title: "Part One (The App)"
         path: https://github.com/cjdbarlow/Part-One-app
         image: assets/software/part-one.svg
         description: |
           A Flutter app for reading [Part One](https://partone.litfl.com/) offline on iPhone, iPad and Android. Designed to be easily forked for other Quarto projects. [Source on GitHub](https://github.com/cjdbarlow/Part-One-app).
+      - title: "Bedside Notebook (The App)"
+        path: https://github.com/cjdbarlow/bedside-notebook-app
+        image: assets/software/bedside-notebook.png
+        description: |
+          A fork of the Part One app for reading [The Bedside Notebook](https://cjdbarlow.au/bedside-notebook/) offline on iPhone, iPad and Android. [Source on GitHub](https://github.com/cjdbarlow/bedside-notebook-app). [Download on the App Store](https://apps.apple.com/au/app/bedside-notebook/id6811355097){.app-store-badge}
+      - title: "Sideclamp"
+        path: https://github.com/cjdbarlow/sideclamp
+        image: assets/software/sideclamp.png
+        description: |
+          A small macOS menu bar app that starts Sidecar automatically when a compatible iPad is connected over USB. Removes the tedium of picking it from the Display menu each time. [Source on GitHub](https://github.com/cjdbarlow/sideclamp).
+      - title: "SquareTable"
+        path: https://github.com/cjdbarlow/squaretable-vs
+        image: assets/software/squaretable.svg
+        description: |
+          An editor extension for painless writing Markdown (and Pandoc Markdown! Grid tables!). It aligns columns as you type, allows easy removal or reordering of rows/columns/cells/lines, and generally makes writing Part One and Bedside Notebook much, much easier. Available for [VS Code](https://github.com/cjdbarlow/squaretable-vs) and [Sublime Text](https://github.com/cjdbarlow/squaretable-st).
 ---

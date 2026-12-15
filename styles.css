@@ -68,3 +68,14 @@
 #listing-software .quarto-post .metadata {
   display: none;
 }
+
+/* Apple App Store badge*/
+#listing-software .app-store-badge {
+  display: block;
+  width: 120px;
+  height: 40px;
+  margin-top: 0.5rem;
+  background: url("assets/software/app-store-badge.svg") no-repeat left center / contain;
+  text-indent: -9999px;
+  overflow: hidden;
+}
