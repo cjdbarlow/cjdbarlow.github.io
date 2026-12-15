@@ -14,6 +14,12 @@
     ]
   },
   {
+    "listing": "/software.html",
+    "items": [
+      "/pages/paed_ref.html"
+    ]
+  },
+  {
     "listing": "/writing.html",
     "items": [
       "/posts/forge.html",
@@ -29,12 +35,6 @@
       "/posts/electioneering-part-two.html",
       "/posts/electioneering-part-one.html",
       "/posts/wordle.html"
-    ]
-  },
-  {
-    "listing": "/software.html",
-    "items": [
-      "/pages/paed_ref.html"
     ]
   },
   {

@@ -10,8 +10,8 @@
 <atom:link href="https://cjdbarlow.au/atom.xml" rel="self" type="application/rss+xml"/>
 <description>{{&lt; meta description-meta &gt;}}</description>
 <language>en</language>
-<generator>quarto-1.10.18</generator>
-<lastBuildDate>Mon, 09 Mar 2026 13:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 10 Mar 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Private Git, for the Paranoid Scientist</title>
   <link>https://cjdbarlow.au/posts/forge.html</link>
@@ -650,8 +650,8 @@ Write-Output "Forgejo backup finished."</code></pre>
   <category>tech</category>
   <category>research</category>
   <guid>https://cjdbarlow.au/posts/forge.html</guid>
-  <pubDate>Mon, 09 Mar 2026 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/forge/forge.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Tue, 10 Mar 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/forge/forge.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Building an Email Classifier, Part 4: Classification II</title>
@@ -892,8 +892,8 @@ Write-Output "Forgejo backup finished."</code></pre>
   <category>diy</category>
   <category>tech</category>
   <guid>https://cjdbarlow.au/posts/emaillm-part-four.html</guid>
-  <pubDate>Tue, 03 Mar 2026 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e4.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Wed, 04 Mar 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e4.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Building an Email Classifier, Part 3: Classification I</title>
@@ -1148,8 +1148,8 @@ Write-Output "Forgejo backup finished."</code></pre>
   <category>diy</category>
   <category>tech</category>
   <guid>https://cjdbarlow.au/posts/emaillm-part-three.html</guid>
-  <pubDate>Mon, 02 Mar 2026 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e3.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Tue, 03 Mar 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e3.jpg" medium="image" type="image/jpeg" height="145" width="144"/>
 </item>
 <item>
   <title>Building an Email Classifier, Part 2: Data Extraction and Embeddings</title>
@@ -1434,8 +1434,8 @@ font-style: inherit;">"</span></span></code></pre></div></div>
   <category>diy</category>
   <category>tech</category>
   <guid>https://cjdbarlow.au/posts/emaillm-part-two.html</guid>
-  <pubDate>Sun, 01 Mar 2026 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e2.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Mon, 02 Mar 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e2.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Building an Email Classifier, Part 1: The Plan</title>
@@ -1488,8 +1488,8 @@ Using the first-pass training data to bootstrap a second classifier, and how thi
   <category>diy</category>
   <category>tech</category>
   <guid>https://cjdbarlow.au/posts/emaillm-part-one.html</guid>
-  <pubDate>Sat, 28 Feb 2026 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e1.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/emaillm/e1.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Ghost Listeners and the Shell</title>
@@ -1750,8 +1750,8 @@ font-style: inherit;"> unless-stopped</span></span></code></pre></div></div>
   <category>diy</category>
   <category>tech</category>
   <guid>https://cjdbarlow.au/posts/ghost.html</guid>
-  <pubDate>Sat, 14 Feb 2026 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/ghost/ghost.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Sun, 15 Feb 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/ghost/ghost.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Plotting Bayesian Intervals using ggPlot</title>
@@ -2333,8 +2333,8 @@ font-style: inherit;">NULL</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>ggPlot</category>
   <guid>https://cjdbarlow.au/posts/hdi.html</guid>
-  <pubDate>Wed, 20 Mar 2024 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/hdi/hdi_ai.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Thu, 21 Mar 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/hdi/hdi_ai.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Step by Step: Custom Shoe Rack Construction</title>
@@ -2585,7 +2585,7 @@ The saddle clips can have quite large flanges, which may lead to unsightly protr
  ]]></description>
   <category>DIY</category>
   <guid>https://cjdbarlow.au/posts/shoe-rack.html</guid>
-  <pubDate>Sat, 24 Feb 2024 13:00:00 GMT</pubDate>
+  <pubDate>Sun, 25 Feb 2024 00:00:00 GMT</pubDate>
   <media:content url="https://cjdbarlow.au/posts/assets/rack/ai_design.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -2728,8 +2728,8 @@ The critique of anonymised answers on Zoom was very helpful to my understanding 
 </div></section></div> ]]></description>
   <category>medicine</category>
   <guid>https://cjdbarlow.au/posts/exam-reflections.html</guid>
-  <pubDate>Wed, 13 Dec 2023 13:00:00 GMT</pubDate>
-  <media:content url="https://cjdbarlow.au/posts/assets/reflections/birb.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Thu, 14 Dec 2023 00:00:00 GMT</pubDate>
+  <media:content url="https://cjdbarlow.au/posts/assets/reflections/birb.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Electioneering: Part III</title>
@@ -4503,7 +4503,7 @@ font-style: inherit;">c</span>(stvID, fptpID))</span></code></pre></div></div>
   <category>R</category>
   <category>auspol</category>
   <guid>https://cjdbarlow.au/posts/electioneering-part-three.html</guid>
-  <pubDate>Wed, 08 Nov 2023 13:00:00 GMT</pubDate>
+  <pubDate>Thu, 09 Nov 2023 00:00:00 GMT</pubDate>
   <media:content url="https://cjdbarlow.au/posts/assets/electioneering/e3.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -5452,7 +5452,7 @@ font-style: inherit;"># ... Repeat for the other cities</span></span></code></pr
   <category>R</category>
   <category>auspol</category>
   <guid>https://cjdbarlow.au/posts/electioneering-part-two.html</guid>
-  <pubDate>Tue, 07 Nov 2023 13:00:00 GMT</pubDate>
+  <pubDate>Wed, 08 Nov 2023 00:00:00 GMT</pubDate>
   <media:content url="https://cjdbarlow.au/posts/assets/electioneering/e2.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -6036,7 +6036,7 @@ font-style: inherit;">15000</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>auspol</category>
   <guid>https://cjdbarlow.au/posts/electioneering-part-one.html</guid>
-  <pubDate>Sun, 05 Nov 2023 13:00:00 GMT</pubDate>
+  <pubDate>Mon, 06 Nov 2023 00:00:00 GMT</pubDate>
   <media:content url="https://cjdbarlow.au/posts/assets/electioneering/e1.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -7016,7 +7016,7 @@ font-style: inherit;">"Second Word"</span>))</span></code></pre></div></div>
  ]]></description>
   <category>R</category>
   <guid>https://cjdbarlow.au/posts/wordle.html</guid>
-  <pubDate>Wed, 26 Jan 2022 13:00:00 GMT</pubDate>
+  <pubDate>Thu, 27 Jan 2022 00:00:00 GMT</pubDate>
   <media:content url="https://cjdbarlow.au/posts/assets/wordle/wordle-broken.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 </channel>

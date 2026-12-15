@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c4e1171eb4281116019c604a711c5128.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-204e14f15910316c170267f8d0a55226.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1dfc08fcef81a11ad67b2b411eb3bd8d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4dc0c60fcec6f6d0189073025bd877e1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -100,12 +101,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -141,11 +136,11 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="floating nav-fixed quarto-light">
+<body class="floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -156,8 +151,7 @@ window.Quarto = {
     <span class="navbar-title">C. Jake Barlow</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -261,6 +255,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -283,7 +278,7 @@ window.Quarto = {
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
     
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
@@ -291,7 +286,7 @@ window.Quarto = {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -303,99 +298,104 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-software">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-left" data-index="0" data-listing-file-modified-sort="1790059058141" data-listing-reading-time-sort="7" data-listing-word-count-sort="1271">
-<div class="thumbnail"><a href="./pages/paed_ref.html" class="no-external">
+<div class="quarto-post image-left" data-index="0" data-listing-file-modified-sort="1797304387875" data-listing-reading-time-sort="7" data-listing-word-count-sort="1271">
+<div class="thumbnail"><a href="./pages/paed_ref.html" class="no-external-icon">
 
 <img loading="lazy" src="assets/millipaed_smol.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./pages/paed_ref.html" class="no-external">Millipaed</a>
+<a href="./pages/paed_ref.html" class="no-external-icon">Millipaed</a>
 </h3>
-<div class="delink listing-description"><a href="./pages/paed_ref.html" class="no-external">
-</a><p><a href="./pages/paed_ref.html" class="no-external">A universal dose-finding app for paediatric anaesthesia, covering drug doses, equipment sizes and vital signs. The source data are published on this site as a standalone </a><a href="./pages/paed_ref.html">Paediatric Dose Reference</a>; the app itself is currently private due to app store restrictions for drug dose calculators.</p>
-</div>
-</div>
-<div class="metadata">
-<a href="./pages/paed_ref.html" class="no-external">
+<div class="listing-description">
+<a href="./pages/paed_ref.html" class="no-external-icon">
+<p>A universal dose-finding app for paediatric anaesthesia, covering drug doses, equipment sizes and vital signs. The source data are published on this site as a standalone <span>Paediatric Dose Reference</span>; the app itself is currently private due to app store restrictions for drug dose calculators.</p>
 </a>
 </div>
 </div>
+<div class="metadata">
+
+</div>
+</div>
 <div class="quarto-post image-left" data-index="1">
-<div class="thumbnail"><a href="https://github.com/cjdbarlow/Part-One-app" class="no-external">
+<div class="thumbnail"><a href="https://github.com/cjdbarlow/Part-One-app" class="no-external-icon">
 
 <img loading="lazy" src="assets/software/part-one.svg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/cjdbarlow/Part-One-app" class="no-external">Part One (The App)</a>
+<a href="https://github.com/cjdbarlow/Part-One-app" class="no-external-icon">Part One (The App)</a>
 </h3>
-<div class="delink listing-description"><a href="https://github.com/cjdbarlow/Part-One-app" class="no-external">
-</a><p><a href="https://github.com/cjdbarlow/Part-One-app" class="no-external">A Flutter app for reading </a><a href="https://partone.litfl.com/">Part One</a> offline on iPhone, iPad and Android. Designed to be easily forked for other Quarto projects. <a href="https://github.com/cjdbarlow/Part-One-app">Source on GitHub</a>.</p>
-</div>
-</div>
-<div class="metadata">
-<a href="https://github.com/cjdbarlow/Part-One-app" class="no-external">
+<div class="listing-description">
+<a href="https://github.com/cjdbarlow/Part-One-app" class="no-external-icon">
+<p>A Flutter app for reading <span>Part One</span> offline on iPhone, iPad and Android. Designed to be easily forked for other Quarto projects. <span>Source on GitHub</span>.</p>
 </a>
 </div>
 </div>
+<div class="metadata">
+
+</div>
+</div>
 <div class="quarto-post image-left" data-index="2">
-<div class="thumbnail"><a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external">
+<div class="thumbnail"><a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external-icon">
 
 <img loading="lazy" src="assets/software/bedside-notebook.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external">Bedside Notebook (The App)</a>
+<a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external-icon">Bedside Notebook (The App)</a>
 </h3>
-<div class="delink listing-description"><a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external">
-</a><p><a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external">A fork of the Part One app for reading </a><a href="https://cjdbarlow.au/bedside-notebook/">The Bedside Notebook</a> offline on iPhone, iPad and Android. <a href="https://github.com/cjdbarlow/bedside-notebook-app">Source on GitHub</a>. <a href="https://apps.apple.com/au/app/bedside-notebook/id6811355097" class="app-store-badge">Download on the App Store</a></p>
-</div>
-</div>
-<div class="metadata">
-<a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external">
+<div class="listing-description">
+<a href="https://github.com/cjdbarlow/bedside-notebook-app" class="no-external-icon">
+<p>A fork of the Part One app for reading <span>The Bedside Notebook</span> offline on iPhone, iPad and Android. <span>Source on GitHub</span>. <span>Download on the App Store</span></p>
 </a>
 </div>
 </div>
+<div class="metadata">
+
+</div>
+</div>
 <div class="quarto-post image-left" data-index="3">
-<div class="thumbnail"><a href="https://github.com/cjdbarlow/sideclamp" class="no-external">
+<div class="thumbnail"><a href="https://github.com/cjdbarlow/sideclamp" class="no-external-icon">
 
 <img loading="lazy" src="assets/software/sideclamp.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/cjdbarlow/sideclamp" class="no-external">Sideclamp</a>
+<a href="https://github.com/cjdbarlow/sideclamp" class="no-external-icon">Sideclamp</a>
 </h3>
-<div class="delink listing-description"><a href="https://github.com/cjdbarlow/sideclamp" class="no-external">
-</a><p><a href="https://github.com/cjdbarlow/sideclamp" class="no-external">A small macOS menu bar app that starts Sidecar automatically when a compatible iPad is connected over USB. Removes the tedium of picking it from the Display menu each time. </a><a href="https://github.com/cjdbarlow/sideclamp">Source on GitHub</a>.</p>
-</div>
-</div>
-<div class="metadata">
-<a href="https://github.com/cjdbarlow/sideclamp" class="no-external">
+<div class="listing-description">
+<a href="https://github.com/cjdbarlow/sideclamp" class="no-external-icon">
+<p>A small macOS menu bar app that starts Sidecar automatically when a compatible iPad is connected over USB. Removes the tedium of picking it from the Display menu each time. <span>Source on GitHub</span>.</p>
 </a>
 </div>
 </div>
+<div class="metadata">
+
+</div>
+</div>
 <div class="quarto-post image-left" data-index="4">
-<div class="thumbnail"><a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external">
+<div class="thumbnail"><a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external-icon">
 
 <img loading="lazy" src="assets/software/squaretable.svg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external">SquareTable</a>
+<a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external-icon">SquareTable</a>
 </h3>
-<div class="delink listing-description"><a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external">
-</a><p><a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external">An editor extension for painless writing Markdown (and Pandoc Markdown! Grid tables!). It aligns columns as you type, allows easy removal or reordering of rows/columns/cells/lines, and generally makes writing Part One and Bedside Notebook much, much easier. Available for </a><a href="https://github.com/cjdbarlow/squaretable-vs">VS Code</a> and <a href="https://github.com/cjdbarlow/squaretable-st">Sublime Text</a>.</p>
+<div class="listing-description">
+<a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external-icon">
+<p>An editor extension for painless writing Markdown (and Pandoc Markdown! Grid tables!). It aligns columns as you type, allows easy removal or reordering of rows/columns/cells/lines, and generally makes writing Part One and Bedside Notebook much, much easier. Available for <span>VS Code</span> and <span>Sublime Text</span>.</p>
+</a>
 </div>
 </div>
 <div class="metadata">
-<a href="https://github.com/cjdbarlow/squaretable-vs" class="no-external">
-</a>
+
 </div>
 </div>
 </div>
@@ -479,7 +479,8 @@ window.Quarto = {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -488,8 +489,69 @@ window.Quarto = {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -503,6 +565,7 @@ window.Quarto = {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -665,44 +728,54 @@ window.Quarto = {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -800,6 +873,9 @@ window.Quarto = {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
